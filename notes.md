@@ -67,7 +67,7 @@ Also note that `object` can be used as the type parameter, allowing any object t
 E.g.
 
 ~~~cs
-var buffer = new Circularbuffer<object>();
+var buffer = new CircularBuffer<object>();
 ~~~
 
 ### Summary
