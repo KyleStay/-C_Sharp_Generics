@@ -76,4 +76,4 @@ var buffer = new CircularBuffer<object>();
 
 ## Working with Generic Collections
 
-https://app.pluralsight.com/course-player?clipId=bbae2b95-1f41-4a2d-a326-d1dd3969f127
+https://app.pluralsight.com/course-player?clipId=63da4bc1-74fe-432d-aaa6-5e1a5dd39d97
